@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人简介 | elon Wang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="profile-card">
+      <div class="avatar" aria-hidden="true">EW</div>
+      <h1 id="name">elon Wang</h1>
+      <p class="role">高级研究员 · 人工智能方向</p>
+      <p class="intro">
+        我专注于人工智能技术研究与落地，擅长机器学习、知识图谱与大语言模型，
+        能够结合业务场景完成从问题定义、模型设计到上线迭代的全流程实践。
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:elon.wang@example.com">联系我</a>
+        <a class="btn" href="#projects">查看项目</a>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <h2>基本信息</h2>
+        <ul>
+          <li>所在地：上海</li>
+          <li>邮箱：elon.wang@example.com</li>
+          <li>电话：+86 138-0000-0000</li>
+          <li>兴趣：摄影、跑步、阅读</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <h2>技能栈</h2>
+        <div class="tags">
+          <span>人工智能</span>
+          <span>机器学习</span>
+          <span>知识图谱</span>
+          <span>大语言模型</span>
+          <span>Python</span>
+          <span>PyTorch</span>
+          <span>NLP</span>
+          <span>MLOps</span>
+        </div>
+      </article>
+
+      <article class="panel" id="projects">
+        <h2>代表项目</h2>
+        <div class="project">
+          <h3>企业知识问答平台</h3>
+          <p>基于知识图谱与大语言模型构建 RAG 问答系统，回答准确率提升 32%。</p>
+        </div>
+        <div class="project">
+          <h3>智能风控模型升级</h3>
+          <p>主导机器学习模型迭代与特征工程优化，风险识别召回率提升 21%。</p>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2>自我评价</h2>
+        <p>
+          具备扎实的算法基础与跨团队协作能力，能够在研究深度与工程效率之间取得平衡。
+          持续关注前沿技术演进，并推动模型能力转化为可量化的业务价值。
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <small>© <span id="year"></span> elon Wang · Personal Profile</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
